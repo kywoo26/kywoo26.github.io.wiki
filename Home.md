@@ -24,11 +24,13 @@ npm run build
 
 cline에서
 ![image](https://github.com/user-attachments/assets/3ea66cc4-c47c-4360-bb16-c86fc9f5d409)
-"+" 옆에 메뉴 (MCP Servers)
+'\+'모양 옆에 메뉴 (MCP Servers)
 
 ![image](https://github.com/user-attachments/assets/d8b6c437-5a56-40fa-abd9-f8f153938ec9)
 Edit Configuration
 
+
+cline_mcp_settings.json 열리면
 ```json
 {
   "mcpServers": {
